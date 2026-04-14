@@ -37,7 +37,6 @@ github:jsoftware/demos_qtdemo
 github:jsoftware/demos_wd
 github:jsoftware/demos_wdplot
 github:jsoftware/dev_eformat
-github:jsoftware/dev_fold
 github:jsoftware/dev_lu
 github:jsoftware/dev_modular
 github:jsoftware/docs_joxygen
@@ -80,6 +79,7 @@ github:jsoftware/graphics_pplatimg
 github:jsoftware/graphics_print
 github:jsoftware/graphics_treemap
 github:jsoftware/graphics_viewmat
+github:jsoftware/graphics_viewmax
 github:jsoftware/gui_cobrowser
 github:jsoftware/ide_ja
 github:jsoftware/ide_jhs
